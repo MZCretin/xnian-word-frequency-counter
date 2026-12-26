@@ -1,0 +1,22 @@
+---
+import Tool from '../tools/word-frequency-counter/Tool.astro';
+import '../styles.css';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Word Frequency Counter</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Word Frequency Counter</h1>
+        <p>Rank words by frequency in a passage and export counts with one word per line. Choose whether case matters.</p>
+        <a href="https://xnian.app/text/word-frequency-counter/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=word_frequency_counter">Try the live online demo</a>
+      </header>
+      <Tool locale="en" />
+    </main>
+  </body>
+</html>

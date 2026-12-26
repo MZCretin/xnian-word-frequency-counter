@@ -1,0 +1,27 @@
+---
+import type { Locale } from '../../i18n/locales';
+import { uiText } from '../../i18n/catalog';
+import Workbench from '../../components/Workbench.astro';
+import en from '../../i18n/ui/en/word-frequency-counter.json';
+interface Props {
+  locale: Locale;
+}
+const text = uiText(en, 'word-frequency-counter', Astro.props.locale);
+---
+
+<Workbench
+  labels={{
+    reset: text.reset,
+    ignore: text.ignore,
+    source: text.source,
+    result: text.result,
+    copy: text.copy,
+    copied: text.copied,
+    manual: text.manual,
+    error: text.error,
+  }}
+/>
+<script>
+  import { transform } from '../../lib/workbench/transform';
+  transform('frequency');
+</script>
